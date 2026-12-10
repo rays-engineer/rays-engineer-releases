@@ -7,10 +7,15 @@ rally stage runs) against your best one by distance.
 
 ![Comparing two race laps against the qualifying reference lap](images/analysis.png)
 
+## Coming to Steam
+
+**0.0.3 is the last version on GitHub.** From 1.0, Rays Engineer is published on **Steam** (free),
+which installs and updates it. The link follows here and on Discord once the store page is live.
+
 ## Download
 
 **[Latest release](../../releases/latest)** — download `Rays.Engineer.Setup.<version>.exe` and run it.
-All versions: [Releases](../../releases). What changed: [`CHANGELOG.md`](CHANGELOG.md).
+What changed: [`CHANGELOG.md`](CHANGELOG.md).
 
 This repository only holds the downloads, this README and the changelog. The source code is not public.
 
@@ -29,7 +34,9 @@ Requirements: Windows 10 or 11, 64-bit.
 - Delta, speed, throttle, brake, steering and gear against a reference lap, synced charts and zoom,
   plus any other recorded channel (tyre temperatures, pressures, fuel, …)
 - Track map, corner table and corner map (lines, brake point, apex, throttle-on per lap)
+- Analysis panes: put traces, track map, corners and more side by side
 - Consistency, theoretical best, under-/oversteer estimate, setup comparison
+- LMU: race results with incidents, and a **Career** page with personal bests for all games
 - Live voice feedback: a race-engineer call after every valid lap (AC, ACC) and a debrief after each
   rally stage (AC Rally), German or English
 - Export and import sessions (`.rses`) and single laps (`.rlap`)
@@ -46,12 +53,15 @@ app, which sends what Claude reads to Anthropic.
 On Discord: **[discord.gg/HdP2qAQ4cm](https://discord.gg/HdP2qAQ4cm)** — bugs in `bug-reports`,
 ideas in `ideas`. Issues and pull requests are switched off here.
 
-## Why GitHub?
-
-Rays Engineer is a free hobby project. A website of its own would cost a monthly fee; GitHub hosts
-the downloads for free, so the app stays free.
-
 ## License
 
 [PolyForm Noncommercial License 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0/) —
 you may use and share Rays Engineer for any noncommercial purpose. Commercial use is not permitted.
+The full terms (no warranty, privacy, open-source components) are shown by the installer and in the
+app under Settings › About › Licenses.
+
+## Trademarks
+
+Rays Engineer is an independent tool and is not affiliated with, endorsed or sponsored by the makers
+or publishers of the supported games. All game names and trademarks belong to their owners and are
+used only to say which games the app works with.
