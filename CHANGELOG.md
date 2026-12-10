@@ -18,7 +18,7 @@ without a section for its version.
 ### Added
 
 - LMU: **race results** from LMU's result logs (`UserData\Log\Results`) in each session — finishing position overall and in class, places gained, best lap vs the field, position per lap, and an **Incidents** list (contacts, penalties with reason, track-limit warnings, damage). Click an incident to see its lap in the traces at that moment. The lap table shows your position after each lap.
-- **Career** page: races, wins, podiums, positions gained, incidents per 100 km, distance since your last incident, share of invalid laps, penalties by reason, every result — and personal bests (best and theoretical lap) per track and car for all games, sortable by every column.
+- **Career** page: races, wins, podiums, positions gained, incidents per 100 km, distance since your last incident, share of invalid laps, penalties by reason, every result — and personal bests (best and theoretical lap) per track and car for all games, sortable by every column. LMU shows the incident map, the results and the personal bests as tabs.
 - Career › **Incident map**: where on a track your incidents happened over all your sessions there (contacts, penalties, track limits, damage) — click one to see it in the traces.
 - LMU: **Watch in LMU** opens a session's replay in LMU, also 5 s before an incident — through the optional **LMU connection** (Settings, off by default) to LMU's own local API on this PC.
 - Claude: tool `get_session_result` — LMU's result with the incidents, the corner they happened in and the places they cost.
